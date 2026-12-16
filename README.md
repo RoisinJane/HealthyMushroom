@@ -110,34 +110,26 @@ are also different measurements, so they should not be read as a single
 directly comparable leaderboard. Detailed fold reports and OOF predictions
 are not included in this repository.
 
-### Key Findings
+## Key Findings & Lessons Learned
 
-- The Rolling-60 Extra Trees model achieved the best official challenge score
-  of 71/100.
-- More complex models and ensemble strategies did not consistently improve
-  performance on the hidden evaluation set.
-- The discrepancy between local cross-validation and official scores
-  highlights the importance of generalization to unseen participants and
-  robust validation strategies.
-- Model selection also needs to account for computational efficiency and
-  deployment constraints, rather than predictive performance alone.
-
-## Generalization and lessons
-
-- Grouping folds by participant avoids the optimistic leakage that can arise
-  when windows from the same person occur in both training and validation.
-- Round 4 achieved a higher recorded local OOF Macro-F1 than earlier rounds
-  but a lower official score than Round 2. Local validation was useful for
-  model selection, but did not fully predict hidden-set performance.
-- The challenge's Stress labels were associated with the STRESS protocol,
-  while Activity labels came from exercise protocols. This protocol/label
-  association limits how confidently local cross-participant results can be
-  generalized to other settings.
-- Stress was the most challenging class; the baseline produced many Stress
-  false positives, especially on Rest windows.
-- Feature extraction was a significant runtime cost. Faster cumulative
-  statistics helped make a compact XGBoost candidate practical, while the
-  later soft-voting model's recorded runtime was higher.
+- **Model selection:** The Rolling-60 Extra Trees model achieved the best
+  official challenge score of 71/100, outperforming the more complex XGBoost
+  and soft-voting ensemble submissions.
+- **Generalization:** Round 4 achieved a higher local OOF Macro-F1 but a lower
+  official score than Round 2, showing that stronger local validation
+  performance does not necessarily translate to better hidden-set
+  performance.
+- **Data leakage prevention:** Participant-grouped cross-validation prevents
+  windows from the same individual from appearing in both training and
+  validation sets.
+- **Dataset limitations:** The association between experimental protocols and
+  class labels limits the generalizability of cross-participant results to
+  other settings.
+- **Error analysis:** Stress was the most challenging class, with the baseline
+  producing frequent false positives, particularly on Rest windows.
+- **Computational efficiency:** Feature extraction was a significant runtime
+  cost. Cumulative statistics improved computational efficiency, while the
+  later soft-voting ensemble incurred higher recorded runtime.
 
 ## Technical work in this repository
 
