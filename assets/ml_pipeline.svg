@@ -1,0 +1,56 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1080" height="390" viewBox="0 0 1080 390" role="img" aria-labelledby="title desc">
+  <title id="title">Competition machine-learning pipeline</title>
+  <desc id="desc">Challenge signals and labels flow through data audit, window target creation, causal signal features, participant-grouped validation, model experiments, and ONNX submission checks.</desc>
+  <rect width="1080" height="390" rx="18" fill="#f8fafc"/>
+  <text x="38" y="48" fill="#172033" font-family="Arial, sans-serif" font-size="24" font-weight="700">Participant-independent ML pipeline</text>
+  <text x="38" y="74" fill="#64748b" font-family="Arial, sans-serif" font-size="14">Signal-aware features and evaluation aligned to the competition interface</text>
+  <g fill="#ffffff" stroke="#cbd5e1" stroke-width="1.5">
+    <rect x="34" y="128" width="145" height="106" rx="12"/>
+    <rect x="211" y="128" width="145" height="106" rx="12"/>
+    <rect x="388" y="128" width="145" height="106" rx="12"/>
+    <rect x="565" y="128" width="145" height="106" rx="12"/>
+    <rect x="742" y="128" width="145" height="106" rx="12"/>
+    <rect x="919" y="128" width="127" height="106" rx="12"/>
+  </g>
+  <g fill="#dbeafe" stroke="#93c5fd">
+    <rect x="34" y="128" width="145" height="7" rx="4"/>
+    <rect x="211" y="128" width="145" height="7" rx="4"/>
+    <rect x="388" y="128" width="145" height="7" rx="4"/>
+    <rect x="565" y="128" width="145" height="7" rx="4"/>
+    <rect x="742" y="128" width="145" height="7" rx="4"/>
+    <rect x="919" y="128" width="127" height="7" rx="4"/>
+  </g>
+  <g fill="#172033" font-family="Arial, sans-serif" font-size="14" font-weight="700" text-anchor="middle">
+    <text x="106" y="164"><tspan x="106">Challenge</tspan><tspan x="106" dy="19">signals + labels</tspan></text>
+    <text x="283" y="164"><tspan x="283">Dataset</tspan><tspan x="283" dy="19">audit</tspan></text>
+    <text x="460" y="164"><tspan x="460">10-second</tspan><tspan x="460" dy="19">window targets</tspan></text>
+    <text x="637" y="164"><tspan x="637">Causal features</tspan><tspan x="637" dy="19">by signal/session</tspan></text>
+    <text x="814" y="164"><tspan x="814">Participant-</tspan><tspan x="814" dy="19">grouped CV</tspan></text>
+    <text x="982" y="164"><tspan x="982">Model +</tspan><tspan x="982" dy="19">ONNX checks</tspan></text>
+  </g>
+  <g fill="#64748b" font-family="Arial, sans-serif" font-size="11" text-anchor="middle">
+    <text x="106" y="211"><tspan x="106">BVP · EDA · HR</tspan><tspan x="106" dy="14">IBI · temperature</tspan></text>
+    <text x="283" y="211"><tspan x="283">sampling · missingness</tspan><tspan x="283" dy="14">participant coverage</tspan></text>
+    <text x="460" y="211"><tspan x="460">majority labels</tspan><tspan x="460" dy="14">drop ambiguous ties</tspan></text>
+    <text x="637" y="211"><tspan x="637">10/30/60s history</tspan><tspan x="637" dy="14">relative baselines</tspan></text>
+    <text x="814" y="211"><tspan x="814">StratifiedGroupKFold</tspan><tspan x="814" dy="14">unseen participants</tspan></text>
+    <text x="982" y="211"><tspan x="982">trees · XGBoost</tspan><tspan x="982" dy="14">soft voting</tspan></text>
+  </g>
+  <g stroke="#64748b" stroke-width="2" fill="none">
+    <line x1="180" y1="181" x2="202" y2="181"/>
+    <line x1="357" y1="181" x2="379" y2="181"/>
+    <line x1="534" y1="181" x2="556" y2="181"/>
+    <line x1="711" y1="181" x2="733" y2="181"/>
+    <line x1="888" y1="181" x2="910" y2="181"/>
+  </g>
+  <g fill="#64748b">
+    <path d="M202 176l8 5-8 5z"/>
+    <path d="M379 176l8 5-8 5z"/>
+    <path d="M556 176l8 5-8 5z"/>
+    <path d="M733 176l8 5-8 5z"/>
+    <path d="M910 176l8 5-8 5z"/>
+  </g>
+  <rect x="34" y="278" width="1012" height="62" rx="10" fill="#eff6ff"/>
+  <text x="54" y="303" fill="#1e3a8a" font-family="Arial, sans-serif" font-size="13" font-weight="700">Evaluation and deployment guardrails</text>
+  <text x="54" y="325" fill="#334155" font-family="Arial, sans-serif" font-size="12">Causal, session-local history · no participant overlap across folds · macro-F1 on 10-second windows · CPU inference and submission packaging checks</text>
+</svg>

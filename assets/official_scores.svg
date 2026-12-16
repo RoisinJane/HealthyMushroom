@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="340" viewBox="0 0 900 340" role="img" aria-labelledby="title desc">
+  <title id="title">Official Huawei Finland Tech Arena scores</title>
+  <desc id="desc">Scores out of 100: Round 1, 69; Round 2, 71; Round 3, 70; Round 4, 64.</desc>
+  <rect width="900" height="340" rx="18" fill="#f8fafc"/>
+  <text x="52" y="52" fill="#172033" font-family="Arial, sans-serif" font-size="24" font-weight="700">Official challenge score by round</text>
+  <text x="52" y="78" fill="#64748b" font-family="Arial, sans-serif" font-size="14">Huawei Finland Tech Arena 2026 · score out of 100</text>
+  <g font-family="Arial, sans-serif" font-size="14" fill="#475569">
+    <text x="52" y="128">Round 1</text>
+    <text x="52" y="178">Round 2</text>
+    <text x="52" y="228">Round 3</text>
+    <text x="52" y="278">Round 4</text>
+  </g>
+  <g fill="#e2e8f0">
+    <rect x="150" y="106" width="620" height="28" rx="7"/>
+    <rect x="150" y="156" width="620" height="28" rx="7"/>
+    <rect x="150" y="206" width="620" height="28" rx="7"/>
+    <rect x="150" y="256" width="620" height="28" rx="7"/>
+  </g>
+  <g fill="#2563eb">
+    <rect x="150" y="106" width="427.8" height="28" rx="7"/>
+    <rect x="150" y="156" width="440.2" height="28" rx="7"/>
+    <rect x="150" y="206" width="434" height="28" rx="7"/>
+  </g>
+  <rect x="150" y="256" width="396.8" height="28" rx="7" fill="#64748b"/>
+  <g fill="#172033" font-family="Arial, sans-serif" font-size="15" font-weight="700">
+    <text x="590" y="126">69</text>
+    <text x="602" y="176">71</text>
+    <text x="596" y="226">70</text>
+    <text x="559" y="276">64</text>
+  </g>
+  <g stroke="#cbd5e1" stroke-width="1">
+    <line x1="150" y1="298" x2="770" y2="298"/>
+    <line x1="150" y1="294" x2="150" y2="302"/>
+    <line x1="274" y1="294" x2="274" y2="302"/>
+    <line x1="398" y1="294" x2="398" y2="302"/>
+    <line x1="522" y1="294" x2="522" y2="302"/>
+    <line x1="646" y1="294" x2="646" y2="302"/>
+    <line x1="770" y1="294" x2="770" y2="302"/>
+  </g>
+  <g fill="#64748b" font-family="Arial, sans-serif" font-size="12" text-anchor="middle">
+    <text x="150" y="321">0</text>
+    <text x="274" y="321">20</text>
+    <text x="398" y="321">40</text>
+    <text x="522" y="321">60</text>
+    <text x="646" y="321">80</text>
+    <text x="770" y="321">100</text>
+  </g>
+</svg>
