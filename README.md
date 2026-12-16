@@ -110,6 +110,18 @@ are also different measurements, so they should not be read as a single
 directly comparable leaderboard. Detailed fold reports and OOF predictions
 are not included in this repository.
 
+### Key Findings
+
+- The Rolling-60 Extra Trees model achieved the best official challenge score
+  of 71/100.
+- More complex models and ensemble strategies did not consistently improve
+  performance on the hidden evaluation set.
+- The discrepancy between local cross-validation and official scores
+  highlights the importance of generalization to unseen participants and
+  robust validation strategies.
+- Model selection also needs to account for computational efficiency and
+  deployment constraints, rather than predictive performance alone.
+
 ## Generalization and lessons
 
 - Grouping folds by participant avoids the optimistic leakage that can arise
